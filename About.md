@@ -1,5 +1,3 @@
-# Welcome to the martinfreedman.github.io wiki!
-
 ## Introduction 
 This is a temporary home for my coding blog, which does not have a name yet. 
 I will dump my coding ideas, rants and raves in this wiki for now, whilst I decide upon a proper blogging platform. Once I have decided I can move this content there.
@@ -37,5 +35,5 @@ Coding ideas, C#, Linq, F#, what functional programming really is, function-leve
 
 Lets see. 
 
-
+[Home](Home)
 
